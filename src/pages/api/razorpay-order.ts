@@ -20,8 +20,8 @@ export default async function handler(
     });
   }
 
-  if (!amount || typeof amount !== "number") {
-    return res.status(400).json({ error: "Invalid amount provided." });
+  if (typeof amount !== "number" || !Number.isSafeInteger(amount) || amount < 100) {
+    return res.status(400).json({ error: "Amount must be at least 100 paise." });
   }
 
   try {

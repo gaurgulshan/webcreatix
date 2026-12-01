@@ -122,6 +122,10 @@
             "url": "/offers"
           },
           {
+            "label": "Payment details",
+            "url": "/payment"
+          },
+          {
             "label": "Portfolio",
             "url": "/portfolio"
           },
