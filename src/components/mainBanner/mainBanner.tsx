@@ -1,6 +1,5 @@
 import styles from "./mainBanner.module.scss";
 import React from "react";
-import Image from "next/image";
 import { motion, Variants } from "framer-motion";
 
 const containerVariants: Variants = {
@@ -25,63 +24,71 @@ const wordVariants: Variants = {
   },
 };
 
-const MainBanner = (props: any) => {
-  const { compData } = props;
+type MainBannerProps = {
+  compData?: {
+    eyebrow?: string;
+    heading?: string;
+    subHeading?: string;
+    proofPoint?: string;
+    primaryLabel?: string;
+    primaryUrl?: string;
+    secondaryLabel?: string;
+    secondaryUrl?: string;
+  };
+};
 
-  const headingWords =
-    compData?.heading?.replace(/<[^>]*>/g, "")?.split(" ") || [];
-  const subHeadingWords =
-    compData?.subHeading?.replace(/<[^>]*>/g, "")?.split(" ") || [];
+const MainBanner = ({ compData }: MainBannerProps) => {
+  const headingWords = compData?.heading?.split(" ") || [];
 
   return (
     <div id="promo-block" className={styles.sliderWrapper}>
       <div className={styles.bannerContainer}>
         <div className={styles.imageWrapper}></div>
-        <div className="container">
-          <div className={styles.textContainer}>
-            {/* Animated Heading */}
-            <motion.div
+        <div className={styles.textContainer}>
+          {compData?.eyebrow && (
+            <p className={styles.eyebrow}>{compData.eyebrow}</p>
+          )}
+          {compData?.heading && (
+            <motion.h1
               className={styles.heading}
               variants={containerVariants}
               initial="hidden"
               animate="visible"
             >
-              {headingWords.map((word: string, i: number) => (
-                <motion.span
-                  key={i}
-                  variants={wordVariants}
-                  style={{ display: "inline-block", marginRight: "8px" }}
-                >
-                  {word}
-                </motion.span>
+              {headingWords.map((word, i) => (
+                <React.Fragment key={`${word}-${i}`}>
+                  <motion.span
+                    variants={wordVariants}
+                    style={{ display: "inline-block" }}
+                  >
+                    {word}
+                  </motion.span>
+                  {i < headingWords.length - 1 ? " " : null}
+                </React.Fragment>
               ))}
-            </motion.div>
+            </motion.h1>
+          )}
 
-            {/* Animated Subheading */}
-            <motion.div
-              className={styles.subHeading}
-              variants={containerVariants}
-              initial="hidden"
-              animate="visible"
-            >
-              {subHeadingWords.map((word: string, i: number) => (
-                <motion.span
-                  key={i}
-                  variants={wordVariants}
-                  style={{ display: "inline-block", marginRight: "6px" }}
-                >
-                  {word}
-                </motion.span>
-              ))}
-            </motion.div>
+          {compData?.subHeading && (
+            <p className={styles.subHeading}>{compData.subHeading}</p>
+          )}
 
-            <div className={styles.buttonWrapper}>
-              <a href={compData?.url1}>{compData?.label1}</a>
-              <a href={compData?.url2}>{compData?.label2}</a>
-              <a href={compData?.url3}>{compData?.label3}</a>
-              <a href={compData?.url4}>{compData?.label4}</a>
-            </div>
+          <div className={styles.buttonWrapper}>
+            {compData?.primaryLabel && compData.primaryUrl && (
+              <a className={styles.primaryButton} href={compData.primaryUrl}>
+                {compData.primaryLabel}
+              </a>
+            )}
+            {compData?.secondaryLabel && compData.secondaryUrl && (
+              <a className={styles.secondaryButton} href={compData.secondaryUrl}>
+                {compData.secondaryLabel}
+              </a>
+            )}
           </div>
+
+          {compData?.proofPoint && (
+            <p className={styles.proofPoint}>{compData.proofPoint}</p>
+          )}
         </div>
       </div>
     </div>

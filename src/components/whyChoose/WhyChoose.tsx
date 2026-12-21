@@ -6,7 +6,7 @@ const WhyChoose = (props: any) => {
     <div className={styles.Wrapper}>
       <div className="container">
         <div className={styles.offering}>
-          <h1>{compData?.title}</h1>
+          <h2>{compData?.title}</h2>
           {compData?.items?.map((item: any, index: number) => (
             <div key={index}>
               <h4>

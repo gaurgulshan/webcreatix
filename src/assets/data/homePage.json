@@ -1,17 +1,13 @@
 {
   "mainBanner": {
-    "imageSource": "/images/bannerbg.png",
-    "imgAlt": "Web Design, App Design, Social Media Marketing, and SEO WebCreatix.com",
-    "heading": "Digital <em>Transformation</em>",
-    "subHeading": "Web Design, App Design, Social Media Marketing, and SEO WebCreatix.com",
-    "label1": "WebSite Design",
-    "url1": "/services/web-design-development",
-    "label2": "App Development",
-    "url2": "/services/mobile-app-development",
-    "label3": "Social Media",
-    "url3": "/services/social-media-marketing",
-    "label4": "SEO",
-    "url4": "/services/seo-services"
+    "eyebrow": "Delhi-based web design & development",
+    "heading": "Website Design & Development in Delhi",
+    "subHeading": "WebCreatix builds responsive business websites, e-commerce stores and custom web solutions for businesses across Delhi NCR and India.",
+    "proofPoint": "Practical project guidance | Search-friendly foundations | Built around your business goals",
+    "primaryLabel": "Discuss your project",
+    "primaryUrl": "/contact",
+    "secondaryLabel": "See our work",
+    "secondaryUrl": "portfolio"
   },
   "overview": {
     "heading": "<span>WebCreatix</span><br />Website Design &amp; Development Company in Delhi",
@@ -139,8 +135,8 @@
         "name": "Websites Delivered"
       },
       {
-        "number": "18+",
-        "name": "Years Experience"
+        "number": "2023",
+        "name": "Established"
       },
       
       {

@@ -27,13 +27,11 @@ export default function Home() {
     <>
       <Head>
   {/* Primary SEO */}
-  <title>
-    Web Design Company in Uttam Nagar, Delhi | Website Development | WebCreatix
-  </title>
+  <title>Website Design Company in Delhi | WebCreatix</title>
 
   <meta
     name="description"
-    content="WebCreatix is a web design and website development company in Uttam Nagar, Delhi. We create responsive business websites, e-commerce websites, landing pages and SEO-friendly web solutions."
+    content="Delhi-based website design and development company building responsive business, e-commerce and custom websites for clients across Delhi NCR and India."
   />
 
   <meta
@@ -67,7 +65,7 @@ export default function Home() {
 
   <meta
     property="og:title"
-    content="Web Design & Website Development Company in Delhi | WebCreatix"
+    content="Website Design Company in Delhi | WebCreatix"
   />
 
   <meta
@@ -98,7 +96,7 @@ export default function Home() {
 
   <meta
     name="twitter:title"
-    content="Web Design & Website Development Company in Delhi | WebCreatix"
+    content="Website Design Company in Delhi | WebCreatix"
   />
 
   <meta
@@ -121,7 +119,7 @@ export default function Home() {
             "logo": "https://www.webcreatix.com/images/logo-webcreatix.svg",
             "image": "https://www.webcreatix.com/images/logo-webcreatix.svg",
             "description":
-              "WebCreatix is a professional web design and website development company in Delhi offering responsive websites, e-commerce development, landing pages and digital solutions.",
+              "WebCreatix is a Delhi-based website design and development company serving businesses across Delhi NCR and India.",
             "telephone": "+91-9625791723",
             "email": "info@webcreatix.com",
             "address": {
@@ -138,6 +136,10 @@ export default function Home() {
               {
                 "@type": "Place",
                 "name": "Delhi NCR"
+              },
+              {
+                "@type": "Country",
+                "name": "India"
               }
             ],
             "priceRange": "₹₹",
@@ -148,8 +150,7 @@ export default function Home() {
               "Landing Page Design",
               "SEO-Friendly Website Development",
               "Digital Marketing"
-            ],
-            "sameAs": []
+            ]
           },
 
           {
@@ -167,7 +168,7 @@ export default function Home() {
             "@type": "WebPage",
             "@id": "https://www.webcreatix.com/#webpage",
             "url": "https://www.webcreatix.com/",
-            "name": "Web Design Company in Uttam Nagar, Delhi | WebCreatix",
+            "name": "Website Design Company in Delhi | WebCreatix",
             "isPartOf": {
               "@id": "https://www.webcreatix.com/#website"
             },
